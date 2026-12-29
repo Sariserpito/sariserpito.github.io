@@ -1,0 +1,14 @@
+
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.serpitt.pittplayer",
+      "sha256_cert_fingerprints": [
+        "69:F0:C8:25:43:5F:CE:6F:86:AB:BD:E6:1F:C3:28:C3:78:A1:F7:72:A3:A6:04:F4:A7:E7:D2:62:F9:83:B6:43",
+        "EA:58:86:0A:B5:B7:46:AF:41:46:98:33:FC:CA:80:F8:7F:E5:62:2E:EA:AA:7B:DC:BF:D2:24:B9:5E:2B:F9:03"
+      ]
+    }
+  }
+]
